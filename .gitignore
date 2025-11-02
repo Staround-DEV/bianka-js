@@ -1,0 +1,64 @@
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Test coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Build artifacts (keep `dist/` unignored as repo currently contains it)
+build/
+lib/
+.out/
+
+# Caches and temp files
+.cache/
+.tmp/
+temp/
+tmp/
+.eslintcache
+.stylelintcache
+.tsbuildinfo
+.parcel-cache/
+
+# Common framework caches (safe to ignore if present)
+.next/
+.nuxt/
+.svelte-kit/
+
+# Package manager
+node_modules/
+*.tgz
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS / Editor settings
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+

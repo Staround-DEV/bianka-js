@@ -1,0 +1,13 @@
+import { Header, Message } from "./message.js";
+export declare const PackageHeaderTotalLength = 16;
+export declare const BodyProtocolVersionNormal = 0;
+export declare const BodyProtocolVersionZlib = 2;
+export declare const HeaderDefaultVersion = 1;
+export declare const HeaderDefaultOperation = 1;
+export declare const HeaderDefaultSequence = 1;
+export type Inflater = (raw: Uint8Array) => Promise<Uint8Array>;
+export declare function setInflater(fn: Inflater | null): void;
+export declare function packHeader(sequenceID: number, packLength: number, operation: number): Header;
+export declare function unpackHeader(head: Uint8Array): Header;
+export declare function unpackMessage(raw: Uint8Array): Promise<Message[]>;
+export declare function packMessage(sequenceID: number, operation: number, raw: Uint8Array | null): Message;

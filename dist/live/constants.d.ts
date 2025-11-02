@@ -1,0 +1,13 @@
+export declare const AcceptHeader = "Accept";
+export declare const ContentTypeHeader = "Content-Type";
+export declare const AuthorizationHeader = "Authorization";
+export declare const JsonType = "application/json";
+export declare const BiliVersion = "1.0";
+export declare const HmacSha256 = "HMAC-SHA256";
+export declare const BiliTimestampHeader = "x-bili-timestamp";
+export declare const BiliSignatureMethodHeader = "x-bili-signature-method";
+export declare const BiliSignatureNonceHeader = "x-bili-signature-nonce";
+export declare const BiliAccessKeyIdHeader = "x-bili-accesskeyid";
+export declare const BiliSignVersionHeader = "x-bili-signature-version";
+export declare const BiliContentMD5Header = "x-bili-content-md5";
+export declare const HostProdLiveOpen = "https://live-open.biliapi.com";
